@@ -1,0 +1,13 @@
+# IEEE Student Branch - University of Jaffna Website
+# Update the URL below once deployed
+
+User-agent: *
+Allow: /
+
+# Sitemap (uncomment and update URL once deployed)
+# Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml
+
+# Disallow admin/sensitive areas
+Disallow: /includes/
+Disallow: /config.php
+Disallow: /cacert.pem
